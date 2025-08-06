@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lotus Delight - Flavours</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff5f8;
+    }
+    header, footer {
+      background-color: #fce4ec;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      height: 80px;
+    }
+    nav {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .product-card {
+      background: #ffffff;
+      border: 1px solid #ffccdc;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 10px;
+      height: 220px;
+      object-fit: cover;
+    }
+    .product-card h3 {
+      margin: 10px 0 5px 0;
+    }
+    .product-card p {
+      margin: 0;
+      color: #555;
+    }
+    .product-card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #ec407a;
+      color: white;
+      text-decoration: none;
+      border-radius: 20px;
+    }
+    .badge-section {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      padding: 30px;
+      background: #fff0f5;
+    }
+    .badge {
+      background: #ffffff;
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: 1px solid #ffb6c1;
+    }
+    .testimonials {
+      background-color: #ffeef2;
+      padding: 40px;
+      text-align: center;
+    }
+    .testimonial {
+      max-width: 500px;
+      margin: 0 auto 20px auto;
+      font-style: italic;
+    }
+    @media screen and (max-width: 600px) {
+      .product-card img {
+        height: 180px;
+      }
+    }
+    .whatsapp-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="lotus delight 2.png" alt="Lotus Delight Logo">
+    <nav>
+      Home | Flavours | Our Story | Contact
+    </nav>
+  </header>
+
+  <section class="badge-section">
+    <div class="badge">Roasted, Not Fried</div>
+    <div class="badge">No Preservatives</div>
+    <div class="badge">Gluten Free</div>
+    <div class="badge">100% Natural</div>
+  </section>
+
+  <section class="product-grid">
+    <div class="product-card">
+      <img src="PERI PERI F1.jpg" alt="Peri Peri Makhana">
+      <h3>Peri Peri</h3>
+      <p>80g Jar</p>
+      <a href="https://wa.me/919341502581?text=I want to order Peri Peri Makhana 80g Jar">Order on WhatsApp</a>
+    </div>
+    <div class="product-card">
+      <img src="CREAM & ONION F1.jpg" alt="Cream & Onion Makhana">
+      <h3>Cream & Onion</h3>
+      <p>80g Jar</p>
+      <a href="https://wa.me/919341502581?text=I want to order Cream & Onion Makhana 80g Jar">Order on WhatsApp</a>
+    </div>
+    <div class="product-card">
+      <img src="himalayan salt f1.jpg" alt="Himalayan Salt Makhana">
+      <h3>Himalayan Salt</h3>
+      <p>80g Jar</p>
+      <a href="https://wa.me/919341502581?text=I want to order Himalayan Salt Makhana 80g Jar">Order on WhatsApp</a>
+    </div>
+    <div class="product-card">
+      <img src="kheer f2.jpeg" alt="Makhana Kheer">
+      <h3>Makhana Kheer</h3>
+      <p>100g Jar</p>
+      <a href="https://wa.me/919341502581?text=I want to order Makhana Kheer 100g Jar">Order on WhatsApp</a>
+    </div>
+    <div class="product-card">
+      <img src="COOKIES F6.jpeg" alt="Makhana Cookies">
+      <h3>Makhana Cookies</h3>
+      <p>150g Box</p>
+      <a href="https://wa.me/919341502581?text=I want to order Makhana Cookies 150g Box">Order on WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial">“These are the crunchiest and tastiest makhanas I've ever had!” – Priya S.</div>
+    <div class="testimonial">“Perfect for healthy snacking without guilt.” – Rahul T.</div>
+  </section>
+
+  <footer>
+    &copy; 2025 Lotus Delight. All rights reserved.
+  </footer>
+
+  <a class="whatsapp-button" href="https://wa.me/919341502581" target="_blank">Chat on WhatsApp</a>
+</body>
+</html>
