@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lotus Delight - Flavours</title>
+  <title>Lotus Delight</title>
   <style>
-    body {
+   body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       margin: 0;
       padding: 0;
@@ -54,7 +54,7 @@
       display: inline-block;
       margin-top: 10px;
       padding: 10px 20px;
-      background-color: #ec407a;
+      background-color: #25D366;
       color: white;
       text-decoration: none;
       border-radius: 20px;
@@ -78,37 +78,45 @@
       padding: 40px;
       text-align: center;
     }
+    .testimonialss {
+      background-color: #ffeef2;
+      padding: 5px;
+      text-align: center;
+    }
     .testimonial {
       max-width: 500px;
       margin: 0 auto 20px auto;
       font-style: italic;
     }
-    @media screen and (max-width: 600px) {
+    .social-icon {
+    width: 5px;   /* adjust size as needed */
+    height: 5px;
+    margin: 1px;
+}
+
+.social-icon {
+    font-size: 5px;  /* reduce size here */
+    margin: 5px;
+}
+    @media screen and (max-width: 10px) {
       .product-card img {
-        height: 180px;
+        height: 10px;
       }
     }
     .whatsapp-button {
       position: fixed;
       bottom: 20px;
       right: 20px;
-      background-color: #25D366;
-      color: white;
-      padding: 12px 20px;
-      border-radius: 50px;
-      font-weight: bold;
-      text-decoration: none;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-      z-index: 1000;
+      
     }
   </style>
 </head>
 <body>
   <header>
-    <img src="lotus delight 2.png" alt="Lotus Delight Logo">
+    <img src="images/logo.png" alt="Lotus Delight Logo">
     <nav>
-      Home | Flavours | Our Story | Contact
-    </nav>
+      <a href="index.html" class="nav-item nav-link">Home</a> | <a href="#Our Products" class="nav-item nav-link">Products</a> | <a href="index.html" class="nav-item nav-link">Our Story</a> |  <a href="#contact" class="nav-item nav-link">Contact</a>
+           </nav>
   </header>
 
   <section class="badge-section">
@@ -117,50 +125,161 @@
     <div class="badge">Gluten Free</div>
     <div class="badge">100% Natural</div>
   </section>
-
+  <!-- Our products Start -->
+        <div class="container-xxl py-5 wow fadeInUp" id="products" data-wow-delay="0.1s">
+            <div class="container">
+                <div class="text-center">
+                    <!-- <h5 class="section-title ff-secondary text-center text-primary fw-normal">Our Products</h5> -->
+                    <h1 class="testimonialss">Our Products </h1>
+                </div>
   <section class="product-grid">
     <div class="product-card">
-      <img src="PERI PERI F1.jpg" alt="Peri Peri Makhana">
+      <img src="images/peri-peri.jpg" alt="Peri Peri Makhana">
       <h3>Peri Peri</h3>
       <p>80g Jar</p>
       <a href="https://wa.me/919341502581?text=I want to order Peri Peri Makhana 80g Jar">Order on WhatsApp</a>
     </div>
     <div class="product-card">
-      <img src="CREAM & ONION F1.jpg" alt="Cream & Onion Makhana">
+      <img src="images/cream-onion.jpg" alt="Cream & Onion Makhana">
       <h3>Cream & Onion</h3>
       <p>80g Jar</p>
       <a href="https://wa.me/919341502581?text=I want to order Cream & Onion Makhana 80g Jar">Order on WhatsApp</a>
     </div>
     <div class="product-card">
-      <img src="himalayan salt f1.jpg" alt="Himalayan Salt Makhana">
+      <img src="images/himalayan-salt.jpg" alt="Himalayan Salt Makhana">
       <h3>Himalayan Salt</h3>
       <p>80g Jar</p>
       <a href="https://wa.me/919341502581?text=I want to order Himalayan Salt Makhana 80g Jar">Order on WhatsApp</a>
     </div>
     <div class="product-card">
-      <img src="kheer f2.jpeg" alt="Makhana Kheer">
+      <img src="images/kheer.jpeg" alt="Makhana Kheer">
       <h3>Makhana Kheer</h3>
       <p>100g Jar</p>
       <a href="https://wa.me/919341502581?text=I want to order Makhana Kheer 100g Jar">Order on WhatsApp</a>
     </div>
     <div class="product-card">
-      <img src="COOKIES F6.jpeg" alt="Makhana Cookies">
+      <img src="images/cookies.jpg" alt="Makhana Cookies">
       <h3>Makhana Cookies</h3>
       <p>150g Box</p>
       <a href="https://wa.me/919341502581?text=I want to order Makhana Cookies 150g Box">Order on WhatsApp</a>
     </div>
   </section>
 
-  <section class="testimonials">
+  <section class="testimonialss">
     <h2>What Our Customers Say</h2>
-    <div class="testimonial">“These are the crunchiest and tastiest makhanas I've ever had!” – Priya S.</div>
-    <div class="testimonial">“Perfect for healthy snacking without guilt.” – Rahul T.</div>
+    <div class="testimonial">“These are the crunchiest and tastiest makhanas I've ever had!” – Prem Babu</div>
+    <div class="testimonial">“Perfect for healthy snacking without guilt.” – Manish Purvey</div>
   </section>
+  
+  
+<!-- Contact Start -->
+        <div class="container-xxl py-5" id="contact">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
 
-  <footer>
-    &copy; 2025 Lotus Delight. All rights reserved.
+                    <h2 class="testimonials">Contact For Any Query</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="row gy-4">
+                            <div class="col-md-4">
+                                <h5 class="section-title ff-secondary fw-normal text-start text-primary">Location</h5>
+                                <!-- Commented<p><i class="fa fa-map-marker-alt text-primary me-2"></i><a href="#location"
+                                        style="text-decoration: none; color: gray;"> Purvi Tola, Saristabad, Opp 70 feet Bypass, 
+                                                Anishabad, Patna Sadar, Patna, Bihar-800002</a></p>-->
+                                                <li><a href="https://www.google.com/maps/place/25%C2%B035'03.7%22N+85%C2%B007'08.7%22E/@25.5843722,85.1184343,19z/data=!3m1!4b1!4m12!1m7!3m6!1s0x39ed590f7846c543:0xdb13bcd42f5308b1!2sSahyog+Home+Mart!8m2!3d25.5848285!4d85.1192056!16s%2Fg%2F11h02knrv9!3m3!8m2!3d25.584371!4d85.119078?entry=ttu"  target="_blank" class="area"><sup></sup> Purvi Tola, Saristabad, Opp. 70 Feet Bypass, 
+Anishabad, Patna, Patna Sadar, Patna, 
+Bihar-800002</a></li>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="section-title ff-secondary fw-normal text-start text-primary">Contact Number
+                                </h5>
+                                <p id="phone"><i class="fa fa-phone text-primary me-2"></i><a href="tel:+91-9341502581"
+                                        style="text-decoration: none !important; color: grey;">
+                                        +91-9341502581</a></p>
+                            </div>
+                            <div class="container">
+                                <h5 class="section-title ff-secondary fw-normal text-start text-primary">Email Id</h5>
+                                <p><i class="fa fa-envelope-open text-primary me-2"></i><a
+                                        href="mailto:mapstreak@gmail.com"
+                                        style="text-decoration: none !important; color: grey;">mapstreak@gmail.com</a>
+                                </p>
+                            </div>
+                          <!--  <div id="follow">
+                                <div class="social-icons">
+                                    <p><a href="https://www.facebook.com/MapStreak/" target="_blank"><i
+                                                class="fab fa-facebook-f text-primary me-2"></i></a>
+
+                                    </p>
+                                </div>
+                                <div class="social-icons">
+                                    <p><a href="https://www.instagram.com/mapstreak/" target="_blank"><i
+                                                class="fab fa-instagram text-primary me-2"></i></a>
+
+                                    </p>
+                                </div>
+                                <div class="social-icons">
+                                    <p><a href="https://twitter.com/mapstreak" target="_blank"><i
+                                                class="fab fa-twitter-square text-primary me-2"></i></a>
+
+                                    </p>
+                                </div>
+                                <div class="social-icons">
+                                    <p><a href="https://www.linkedin.com/company/mapstreak-india/" target="_blank"><i
+                                                class="fab fa-linkedin-in text-primary me-2"></i></a>
+
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>-->
+                    <!-- Contact End -->
+ <!-- Footer Start -->
+   <!-- <p>© 2025 Lotus Delight. All Rights Reserved.</p>-->
+   <div class="social-icons">
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="images/instagram.png" alt="Instagram" />
+      </a>
+      <a href="https://www.facebook.com" target="_blank">
+          
+        <img src="images/facebook.png" alt="Facebook" />
+      </a>
+      <a href="https://www.linkedin.com" target="_blank">
+        <img src="images/linkedin.png" alt="LinkedIn" />
+      </a>
+      <a href="https://www.twitter.com" target="_blank">
+        <img src="images/twitter.png" alt="Twitter" />
+      </a>
+    </div>
+ 
+
+    <div <ul class="mlll">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="return-policy.html" target="_blank">Return Shipment</a></li>
+            <li><a href="privacy-policy.html" target="_blank">Privacy Policy</a></li>
+            <li><a href="privacy-policy.html" target="_blank">Terms & Conditions</a></li>
+            
+          </ul>
+        <div class="container-fluid bg-primary text-light footer wow fadeIn" data-wow-delay="0.1s">
+            <div class="testimonials">
+                <div class="copyright">
+                    <div class="row">
+                        <div class="col-12 text-center text-md-center mb-3 mb-md-0">
+                            &copy; <a class="" href="">Lotus Delight 2025 All rights reserved </a><!-- | Designed &
+                            Managed by <i class="fa fa-heart" aria-hidden="true"></i> <a class="border-bottom"
+                                target="_blank" href="https://www.carewebindia.com/"> Care Web India Pvt. Ltd.</a> -->
+                                <div class="col-lg-2 col-md-3 col-4 hove">
+          
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!-- Footer End -->
+
   </footer>
 
-  <a class="whatsapp-button" href="https://wa.me/919341502581" target="_blank">Chat on WhatsApp</a>
+  <a class="whatsapp-button" href="https://wa.me/919341502581" target="_blank"><img src="images/WhatApp.png" alt="WhatsApp" /></a>
 </body>
 </html>
